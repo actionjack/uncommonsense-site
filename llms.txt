@@ -28,6 +28,7 @@
 ## Writing
 
 <!-- writing:start -->
+- [The boring work was the tuition](https://uncommonsense-uk.com/writing/boring-work-was-the-tuition/): Boring, monotonous, repetitive work led me into DevOps. Rebuilding workstations. Installing servers. By hand, one at a time.
 - [Bread crumbing](https://uncommonsense-uk.com/writing/bread-crumbing/): "Explain it to me as if I was a cocker spaniel." I sometimes say that. It usually comes after the fourth or fifth message. I ask a question.
 - [Rent forever](https://uncommonsense-uk.com/writing/rent-forever/): A while back I wanted to run an Oracle database on a VMware cluster. The point of the cluster was simple.
 - [The clones that had an answer key](https://uncommonsense-uk.com/writing/artcraft-answer-key/): The story going round is that someone vibe coded Photoshop.
