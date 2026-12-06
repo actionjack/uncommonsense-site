@@ -28,6 +28,10 @@
 ## Writing
 
 <!-- writing:start -->
+- [Supported, every 30 days](https://uncommonsense-uk.com/writing/supported-every-30-days/): "You could just reinstall your routers every 30 days." That was the offer. We ran VyOS, the open-source fork of Vyatta.
+- [It looked done](https://uncommonsense-uk.com/writing/looked-done/): I was once brought in to finish something that looked done. It was a configuration checker. The unit tests passed. The smoke test failed.
+- [Read the first line](https://uncommonsense-uk.com/writing/read-the-first-line/): "What does this say?" That's all I asked. I was pointing at the first line of the error.
+- [If I fail, it all fails](https://uncommonsense-uk.com/writing/if-i-fail-it-all-fails/): "If I fail, it all fails." I said that last month, and I meant it. A contract had ended.
 - [The boring work was the tuition](https://uncommonsense-uk.com/writing/boring-work-was-the-tuition/): Boring, monotonous, repetitive work led me into DevOps. Rebuilding workstations. Installing servers. By hand, one at a time.
 - [Bread crumbing](https://uncommonsense-uk.com/writing/bread-crumbing/): "Explain it to me as if I was a cocker spaniel." I sometimes say that. It usually comes after the fourth or fifth message. I ask a question.
 - [Rent forever](https://uncommonsense-uk.com/writing/rent-forever/): A while back I wanted to run an Oracle database on a VMware cluster. The point of the cluster was simple.
