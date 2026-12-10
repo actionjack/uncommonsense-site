@@ -28,6 +28,8 @@
 ## Writing
 
 <!-- writing:start -->
+- [AI was mandated](https://uncommonsense-uk.com/writing/ai-mandated/): On this project, using AI isn't just encouraged. It's mandated. The first time I gave it a real task, it failed.
+- [Who holds the veto](https://uncommonsense-uk.com/writing/who-holds-the-veto/): "It felt like building on shifting sand." That's how I'd describe one team I worked in. The longest-serving engineer's word was final.
 - [Supported, every 30 days](https://uncommonsense-uk.com/writing/supported-every-30-days/): "You could just reinstall your routers every 30 days." That was the offer. We ran VyOS, the open-source fork of Vyatta.
 - [It looked done](https://uncommonsense-uk.com/writing/looked-done/): I was once brought in to finish something that looked done. It was a configuration checker. The unit tests passed. The smoke test failed.
 - [Read the first line](https://uncommonsense-uk.com/writing/read-the-first-line/): "What does this say?" That's all I asked. I was pointing at the first line of the error.
