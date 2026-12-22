@@ -209,7 +209,7 @@ def article(p):
 
 
 def card(p):
-    return (f'<a class="post" href="/writing/{p["slug"]}/"><span class="tag">{html.escape(p["tag"])}</span>'
+    return (f'<a class="post" href="/writing/{p["slug"]}/"><img src="/assets/writing/{p["image"]}" alt="" loading="lazy" width="1200" height="627"><span class="tag">{html.escape(p["tag"])}</span>'
             f'<span class="title">{html.escape(p["title"])}</span></a>')
 
 

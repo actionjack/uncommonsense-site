@@ -186,3 +186,23 @@ p { margin: 0; }
 .writing-list a:hover { color: var(--blue-deep); }
 .writing-list span { font-family: var(--font-display); font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
 .article-wrap > .eyebrow { margin-bottom: 0; }
+
+/* Home page: one question per screen, picture first */
+.ask { background: var(--blue); }
+.ask-in { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 72px; padding-bottom: 72px; }
+.ask-copy { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
+.ask .eyebrow { color: var(--ink); margin: 0; }
+.ask h1 { font-weight: 700; font-size: clamp(46px, 8.4vw, 112px); line-height: 0.98; letter-spacing: -0.03em; }
+.ask .lead { color: var(--ink); font-size: clamp(22px, 2.4vw, 30px); max-width: none; }
+.ask-photo { flex: 0 1 300px; width: 300px; }
+.big { min-height: 88vh; display: flex; align-items: flex-end; color: var(--white); padding: 200px 0 64px; background: linear-gradient(90deg, rgba(0,0,0,.86) 20%, transparent 78%), var(--pic) center / cover no-repeat var(--ink); }
+.big .wrap { width: 100%; }
+@media (max-width: 760px) {
+  .big { display: block; min-height: 0; padding: 0 0 56px; background: var(--ink); }
+  .big::before { content: ""; display: block; height: 62vw; margin-bottom: 32px; background: var(--pic) center / cover no-repeat; }
+}
+.big .eyebrow { color: var(--blue); margin-bottom: 16px; }
+.big h2 { color: var(--white); font-weight: 700; font-size: clamp(42px, 7.4vw, 100px); line-height: 1; letter-spacing: -0.03em; max-width: 13ch; margin-bottom: 20px; }
+.big p:last-child { font-size: 21px; max-width: 42ch; }
+.post { overflow: hidden; }
+.post img { width: calc(100% + 64px); max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: -32px -32px 12px; }
