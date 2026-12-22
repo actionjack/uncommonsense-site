@@ -28,6 +28,7 @@
 ## Writing
 
 <!-- writing:start -->
+- [Smartin](https://uncommonsense-uk.com/writing/smartin/): "Smartin." That's what some colleagues called me, years ago, at a previous job. It was a compliment.
 - [AI was mandated](https://uncommonsense-uk.com/writing/ai-mandated/): On this project, using AI isn't just encouraged. It's mandated. The first time I gave it a real task, it failed.
 - [Who holds the veto](https://uncommonsense-uk.com/writing/who-holds-the-veto/): "It felt like building on shifting sand." That's how I'd describe one team I worked in. The longest-serving engineer's word was final.
 - [Supported, every 30 days](https://uncommonsense-uk.com/writing/supported-every-30-days/): "You could just reinstall your routers every 30 days." That was the offer. We ran VyOS, the open-source fork of Vyatta.
