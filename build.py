@@ -11,6 +11,7 @@ Each posts/<slug>.md starts with a front-matter block:
     image: log-that-cannot-be-edited.jpg      (optional, in assets/writing/)
     alt: What the image shows.                 (required if image is set)
     linkedin: https://www.linkedin.com/feed/update/urn:li:activity:.../  (optional)
+    updated: 2026-12-24                        (optional, date of a later edit)
     ---
     Post text. Blank lines separate paragraphs. Lines starting "- " or "* " become a list.
 
@@ -182,6 +183,11 @@ def article(p):
         "publisher": {"@id": f"{SITE}/#business"},
         "keywords": p["tag"],
     }
+    updated = ""
+    if p.get("updated"):
+        jsonld["dateModified"] = p["updated"]
+        day = nice_date(date.fromisoformat(p["updated"]))
+        updated = f' · Updated <time datetime="{p["updated"]}">{day}</time>'
     if p.get("linkedin"):
         jsonld["sameAs"] = p["linkedin"]
     fig = ""
@@ -197,7 +203,7 @@ def article(p):
   <div class="wrap article-wrap">
     <p class="eyebrow"><a href="/writing/">Writing</a> · {html.escape(p['tag'])}</p>
     <h1>{html.escape(p['title'])}</h1>
-    <p class="byline">Martin Jackson · <time datetime="{p['date']}">{nice_date(p['d'])}</time></p>
+    <p class="byline">Martin Jackson · <time datetime="{p['date']}">{nice_date(p['d'])}</time>{updated}</p>
     {fig}<div class="article-body">
 {body_html(p['body'])}
     </div>
@@ -274,7 +280,7 @@ def main():
 
     today = date.today().isoformat()
     urls = [(f"{SITE}/", today), (f"{SITE}/writing/", today)] + [
-        (f"{SITE}/writing/{p['slug']}/", p["date"]) for p in posts]
+        (f"{SITE}/writing/{p['slug']}/", p.get("updated", p["date"])) for p in posts]
     sm = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{m}</lastmod>\n  </url>" for u, m in urls)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

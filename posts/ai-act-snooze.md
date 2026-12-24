@@ -1,11 +1,28 @@
 ---
 title: The AI Act deadline that did not snooze
 date: 2026-08-28
+updated: 2026-12-24
 tag: AI governance
-description: Nearly four weeks ago, parts of the EU AI Act still became applicable. The high-risk deadlines moved. Others did not.
+description: The EU AI Act's main high-risk deadlines moved to 2027 and 2028. Others did not, and two more dates passed on 2 December 2026.
 image: ai-act-snooze.jpg
 alt: A hand reaches out from a rumpled duvet to press an alarm clock on a wooden nightstand, while warm sunrise light pours through tall windows into a dim bedroom.
+site_edit: dated update added above the original post on 24 Dec 2026; the original text below it is unchanged
 ---
+Update, 24 December 2026: two more parts of the Act now apply.
+
+Since 2 December 2026:
+
+* Providers of AI that generates audio, images, video or text generally have to mark its output as AI-generated in a machine-readable way, even if the system was on the EU market before 2 August 2026. The extra time for those older systems has run out.
+* New bans cover using AI to create or alter realistic intimate or sexually explicit material of identifiable people without their consent, or child sexual abuse material. They also cover supplying certain systems that make this possible.
+
+Next: 2 August 2027 for general-purpose AI models that were on the market before 2 August 2025, 2 December 2027 for the high-risk uses listed in Annex III, and 2 August 2028 for high-risk AI in products covered by Annex I.
+
+If I sat on your board, I'd ask one question. For each AI system we use or sell, who can tell me which of these dates applies to us, and show me how they know?
+
+The changes are in the amending regulation: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng
+
+This update isn't legal advice either. The original post, from 28 August 2026, follows as I wrote it.
+
 Nearly four weeks ago, parts of the EU AI Act still became applicable. The high-risk deadlines moved. Others did not.
 
 The EU's Digital Omnibus entered into force on 27 July, and most coverage led with the deferral: the main high-risk requirements moved to December 2027 for Annex III systems, and to August 2028 for product-related Annex I systems.

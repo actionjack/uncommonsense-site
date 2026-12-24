@@ -44,9 +44,9 @@
 - [It's very expensive](https://uncommonsense-uk.com/writing/its-very-expensive/): "It's very expensive." That is what the stallholder said to me, before I had even mentioned the price. I had picked up a crochet belt on their stall.
 - [The bottleneck moved](https://uncommonsense-uk.com/writing/bottleneck-moved/): I've discovered an unexpected productivity problem in 2026. I'm increasingly waiting for AI to finish its work.
 - [When someone refused my first answer](https://uncommonsense-uk.com/writing/refuse-the-first-answer/): "If you were 28 like me, with what you know now, what would you be doing?" Orji Matthew asked me that in a LinkedIn message this week, from Abuja.
-- [The decision problem](https://uncommonsense-uk.com/writing/decision-problem/): Most engineering organisations I see don't have a delivery problem. They have a decision problem.
+- [The decision problem](https://uncommonsense-uk.com/writing/decision-problem/): A decision everyone thought was in flight had never actually been asked. The ask was buried on slide 34.
 - [Judgement over execution](https://uncommonsense-uk.com/writing/judgement-over-execution/): Dropping my own recommendation was the best decision I made for a client this summer. My diagnosis was correct. One person's hours limited their output.
-- [The AI Act deadline that did not snooze](https://uncommonsense-uk.com/writing/ai-act-snooze/): Nearly four weeks ago, parts of the EU AI Act still became applicable. The high-risk deadlines moved. Others did not.
+- [The AI Act deadline that did not snooze](https://uncommonsense-uk.com/writing/ai-act-snooze/): The EU AI Act's main high-risk deadlines moved to 2027 and 2028. Others did not, and two more dates passed on 2 December 2026.
 <!-- writing:end -->
 
 ## Company

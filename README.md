@@ -22,6 +22,8 @@ The Uncommon Sense website. Plain HTML and CSS, no build step, hosted free on Gi
 - The text is the post as published on LinkedIn, word for word, hashtags removed. The one
   exception: a joke or aside that could read as dismissive of a group when quoted out of context
   is cut (deletion only, never reworded) and recorded as `site_edit:` in the post's front matter.
+  An out-of-date post gets a dated update above its original text, plus `updated:`. The decision
+  problem post also has its scene moved to the top. Any such edit needs Martin's approval.
 
 ## Publish on GitHub Pages
 
